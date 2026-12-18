@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Sayyed Taimoor</h1>
+<h1 align="center">Hi 👋, I'm Sayyed Asif</h1>
 
 <h3 align="center">
 Backend-Focused Full-Stack Developer | Designing Scalable Systems with Clean Architecture
@@ -12,7 +12,7 @@ src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3
 
 ## 📫 Contact Me
 
-- 📧 Email: **sayyedtaimoor1@gmail.com**
+- 📧 Email: **sayyedasif2011@gmail.com**
 - 💼 LinkedIn & Coding Profiles below ⬇️
 
 <br/>
@@ -20,7 +20,7 @@ src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3
 ## 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/sayyedtaimoorshah" target="_blank">
+  <a href="https://linkedin.com/in/sayyed" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
          alt="LinkedIn" height="30" width="40"/>
   </a>
