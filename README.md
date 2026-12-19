@@ -1,15 +1,15 @@
 <!-- Clean Fast-Loading Header -->
 <div align="center">
   <h1>Hi there, I'm Sayyed Asif 👋</h1>
-  <a href="https://github.com/strichu">
+  <a href="https://github.com/sayyedasifdev">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Backend+%26+Full-Stack+Developer;DevOps+%26+Forward+Deployed+AI+Engineer" alt="Typing SVG" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://github.com/strichu"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://github.com/sayyedasifdev"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://leetcode.com/u/sayyedasifdev/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-  <a href="https://linkedin.com/in/strichu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://linkedin.com/in/sayyedasifdev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
 <p><img align="right" height="300" width="500"
@@ -88,13 +88,13 @@ A results-driven **backend developer** on a mission to build smarter, faster, an
 ### 🤝 Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/strichu" target="_blank">
+  <a href="https://linkedin.com/in/sayyedasifdev" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
   </a>
   <a href="https://www.leetcode.com/u/sayyedasifdev/" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40" />
   </a>
-  <a href="https://github.com/strichu" target="_blank">
+  <a href="https://github.com/sayyedasifdev" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" height="30" width="40" />
   </a>
 </p>
