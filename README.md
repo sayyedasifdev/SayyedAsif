@@ -2,7 +2,7 @@
 <div align="center">
   <h1>Hi there, I'm Sayyed Asif 👋</h1>
   <a href="https://github.com/sayyedasifdev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=AI+%26+Full-Stack+Developer;DevOps+%26+Forward+Deployed+AI+Engineer" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=AI+Full-Stack+Developer;DevOps+%26+Forward+Deployed+AI+Engineer" alt="Typing SVG" />
   </a>
 </div>
 
